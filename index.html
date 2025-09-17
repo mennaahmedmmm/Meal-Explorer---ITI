@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Overlay for modals or loading -->
+<div id="overlay"></div>
+
+<!-- Header / Search Section -->
+<header id="search">
+  <div class="search-header">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <h1>Meal Explorer</h1>
+  </div>
+  <p>Discover delicious recipes from around the world</p>
+
+  <!-- Food Selector Dropdown -->
+  <select id="selectFood">
+    <option value="" disabled selected>Select a category</option>
+  </select>
+</header>
+
+<!-- Main Content Section -->
+<main class="content" id="content">
+  <!-- Cards for recipes will go here -->
+  <div class="card" id="card"></div>
+</main>
+
+<!-- Detailed Information Section -->
+<section class="information" id="information">
+  <!-- Recipe details will load here -->
+</section>
+    <script src="script.js"></script>
+</body>
+</html>
